@@ -3,10 +3,10 @@
 const axios = require('axios');
 const querystring = require('querystring');
 
-const GLPI_API_URL = process.env.GLPI_API_URL || 'http://172.16.50.85:159/apirest.php/';
-const GLPI_APP_TOKEN = process.env.GLPI_APP_TOKEN || 'Z0sxVgzPrgUA6FSXXBm8w1tyutglv80inzaLheDB';
-const GLPI_USER_LOGIN = process.env.GLPI_USER_LOGIN ||  'glpi';
-const GLPI_USER_PASSWORD = process.env.GLPI_USER_PASSWORD || '1234';
+const GLPI_API_URL = process.env.GLPI_API_URL;
+const GLPI_APP_TOKEN = process.env.GLPI_APP_TOKEN;
+const GLPI_USER_LOGIN = process.env.GLPI_USER_LOGIN;
+const GLPI_USER_PASSWORD = process.env.GLPI_USER_PASSWORD;
 
 
 const getSessionToken = async () => {
