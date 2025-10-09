@@ -3,10 +3,10 @@
 const axios = require('axios');
 
 
-const GLPI_API_URL = process.env.GLPI_API_URL || 'https://chamados.bugbusters.me/apirest.php/';
-const GLPI_APP_TOKEN = process.env.GLPI_APP_TOKEN || 'rNkCgKqtRIfBmY2mVi3zXOhPSXvkYPGSDh4sIuPe';
-const GLPI_USER_LOGIN = process.env.GLPI_USER_LOGIN ||  'diego.salles';
-const GLPI_USER_PASSWORD = process.env.GLPI_USER_PASSWORD || 'Diego1310"';
+const GLPI_API_URL = process.env.GLPI_API_URL;
+const GLPI_APP_TOKEN = process.env.GLPI_APP_TOKEN;
+const GLPI_USER_LOGIN = process.env.GLPI_USER_LOGIN;
+const GLPI_USER_PASSWORD = process.env.GLPI_USER_PASSWORD;
 
 const getSessionToken = async () => {
     console.log('Tentando obter o Session-Token...');
