@@ -3,8 +3,8 @@
 const axios = require('axios');
 const { getSessionToken } = require('../services/glpiAuthService');
 
-const GLPI_API_URL = process.env.GLPI_API_URL || 'https://chamados.bugbusters.me/apirest.php/';
-const GLPI_APP_TOKEN = process.env.GLPI_APP_TOKEN || 'rNkCgKqtRIfBmY2mVi3zXOhPSXvkYPGSDh4sIuPe';
+const GLPI_API_URL = process.env.GLPI_API_URL ;
+const GLPI_APP_TOKEN = process.env.GLPI_APP_TOKEN;
 const GLPI_USER_TOKEN = 'seu_token_permanente_aqui';
 
 const glpiAxios = axios.create({
